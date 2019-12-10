@@ -1,2 +1,9 @@
 ## Aikajana
-- Ma 9.12. Tietokannan, DLL-kirjaston, MVC- ja REST API -projektien sekä Azuren tarvittavien palikoiden luominen.
+- Ma 9.12.
+    - Tietokannan, DLL-kirjaston, MVC- ja REST API -projektien sekä Azuren tarvittavien palikoiden luominen.
+    - Opittua: EF Scaffoldin jälkeen ConnectionStringin siirtäminen application.json-tiedostoon
+
+- Ti 10.12.
+    - MVC- ja REST API -projektien siirtäminen Azureen &rarr; tietokanta ja nettisivut toimivat sekä lokaalisti että pilvessä
+    - Facebook-kirjautuminen
+    - Opittua: Identity-näkymien lisääminen
