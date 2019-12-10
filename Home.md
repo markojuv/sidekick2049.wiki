@@ -5,5 +5,6 @@
 
 - Ti 10.12.
     - MVC- ja REST API -projektien siirtäminen Azureen &rarr; tietokanta ja nettisivut toimivat sekä lokaalisti että pilvessä
-    - Facebook-kirjautuminen
-    - Opittua: Identity-näkymien lisääminen
+    - Autentikaatio: User-tietokannan siirtäminen Azureen
+    - Facebook-, Google-, Microsoft- ja GitHub-kirjautuminen
+    - Opittua: Identity-näkymien lisääminen ja olemassa olevan tietokannan siirtäminen Azureen
