@@ -13,6 +13,8 @@
 - Ke 11.12.
     - Taso 1 Kulkukortti
     - Taso 2 Lista
+    - Taso 3 Reddit
 
 ## Lähteet
-- [https://inducks.org/index.php](https://inducks.org/index.php)
+- Disney-tietokanta [https://inducks.org/index.php](https://inducks.org/index.php)
+- Blade Runner Font [https://www.cufonfonts.com/font/blade-runner-movie-font](https://www.cufonfonts.com/font/blade-runner-movie-font)
