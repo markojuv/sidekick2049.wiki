@@ -18,3 +18,5 @@
 ## Lähteet
 - Disney-tietokanta [https://inducks.org/index.php](https://inducks.org/index.php)
 - Blade Runner Font [https://www.cufonfonts.com/font/blade-runner-movie-font](https://www.cufonfonts.com/font/blade-runner-movie-font)
+- Kuva väkijoukosta [pixabay.com](https://pixabay.com/fi/illustrations/ihmisen-hymi%C3%B6t-hymi%C3%B6it%C3%A4-naamarit-1602493/)
+- Kulkukortti [https://bighugelabs.com/badge.php](https://bighugelabs.com/badge.php)
