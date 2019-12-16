@@ -14,6 +14,15 @@
     - Taso 1 Kulkukortti
     - Taso 2 Lista
     - Taso 3 Reddit
+- To 12.12.
+    - Taso 4 Morse
+    - Taso 6 Levysoitin
+    - Kirjautuneen pelaajan näkymät
+- Pe 13.12.
+    - Taso 5 Labyrintti
+    - Taso 7 Portaikko/Takkahuone
+- Ma 16.12.
+    - Ankka-akvaario
 
 ## Lähteet
 - Disney-tietokanta [https://inducks.org/index.php](https://inducks.org/index.php)
