@@ -22,7 +22,10 @@
     - Taso 5 Labyrintti
     - Taso 7 Portaikko/Takkahuone
 - Ma 16.12.
-    - Ankka-akvaario
+    - Taso 8 Ankka-akvaario
+    - Labyrintin satunnainen autogenerointi
+- Ti 17.12.
+    - CSS
 
 ## Lähteet
 - Disney-tietokanta [https://inducks.org/index.php](https://inducks.org/index.php)
