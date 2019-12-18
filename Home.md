@@ -28,7 +28,11 @@
     - CSS
     - Grafiikkaa
     - Tasojen tehtävien satunnaistaminen
-
+- Ke 18.12.
+    - Projektin esittelyn suunnittelua
+    - Grafiikaa
+    - CSS
+    - Opittua: CSS vie aikaa
 ## Lähteet
 - Disney-tietokanta [https://inducks.org/index.php](https://inducks.org/index.php)
 - Blade Runner Font [https://www.cufonfonts.com/font/blade-runner-movie-font](https://www.cufonfonts.com/font/blade-runner-movie-font)
