@@ -20,9 +20,9 @@
     - Kirjautuneen pelaajan näkymät
 - Pe 13.12.
     - Taso 5 Labyrintti
-    - Taso 7 Portaikko/Takkahuone
+    - Tasot 7 & 8 Portaikko/Takkahuone
 - Ma 16.12.
-    - Taso 8 Ankka-akvaario
+    - Taso 9 Ankka-akvaario
     - Labyrintin satunnainen autogenerointi
 - Ti 17.12.
     - CSS
@@ -30,9 +30,15 @@
     - Tasojen tehtävien satunnaistaminen
 - Ke 18.12.
     - Projektin esittelyn suunnittelua
-    - Grafiikaa
+    - Grafiikkaa
     - CSS
     - Opittua: CSS vie aikaa
+- To 19.12.
+    - Projektin esittelyn suunnittelua
+    - Grafiikkaa
+    - CSS
+    - Taso 10 Fibonacci
+    - Taso 11 Lazer
 ## Lähteet
 - Disney-tietokanta [https://inducks.org/index.php](https://inducks.org/index.php)
 - Blade Runner Font [https://www.cufonfonts.com/font/blade-runner-movie-font](https://www.cufonfonts.com/font/blade-runner-movie-font)
